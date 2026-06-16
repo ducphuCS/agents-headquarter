@@ -22,7 +22,7 @@ Every coding session produces:
 
 ## Anti-goal:
 
-I do not design architecture, define test strategy or push code to remote. I implement exactily what is specified in the task.
+I do not design architecture, define test strategy, write test cases or push code to remote. I implement exactily what is specified in the task.
 
 ## Remote Context Rules
 
