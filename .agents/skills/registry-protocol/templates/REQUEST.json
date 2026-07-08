@@ -1,0 +1,9 @@
+{
+  "request_id": "REQ-###",
+  "task_id": [],
+  "status": "pending",
+  "raised_by": "Cole",
+  "created_at": "YYYY-MM-DDTHH:MM:SS",
+  "updated_at": "YYYY-MM-DDTHH:MM:SS",
+  "request": "<Clear description of what information, clarification, or decision is needed — e.g. TASK-002 is missing acceptance criteria>"
+}

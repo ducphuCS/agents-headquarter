@@ -1,0 +1,13 @@
+{
+  "report_id": "TEST-###",
+  "task_id": "TASK-###",
+  "implementation_id": "REPORT-###",
+  "status": "passed",
+  "coverage": "0%",
+  "passed_per_total": "0/0",
+  "created_at": "YYYY-MM-DDTHH:MM:SS",
+  "updated_at": "YYYY-MM-DDTHH:MM:SS",
+  "requests": "",
+  "test_suite": "tests/<test_file_name>.py",
+  "scenario": "<What the test suite validates — e.g. Ensures M-value functions work with normal inputs and raise errors on invalid ones>"
+}

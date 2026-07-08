@@ -1,0 +1,23 @@
+{
+  "review_id": "REVIEW-###",
+  "created_at": "YYYY-MM-DDTHH:MM:SS",
+  "updated_at": "YYYY-MM-DDTHH:MM:SS",
+  "intention": "<What this review is assessing — e.g. Determine whether the M-value API is well-documented and follows architectural conventions>",
+  "result": [
+    {
+      "category": "alarm",
+      "finding": "<What was found>",
+      "location": "<File path or area of the codebase>"
+    },
+    {
+      "category": "warning",
+      "finding": "<What was found>",
+      "location": "<File path or area of the codebase>"
+    },
+    {
+      "category": "suggestion",
+      "finding": "<What was found>",
+      "location": "<File path or area of the codebase>"
+    }
+  ]
+}

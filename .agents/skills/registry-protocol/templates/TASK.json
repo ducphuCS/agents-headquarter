@@ -1,0 +1,14 @@
+{
+  "task_id": "TASK-###",
+  "title": "<Short imperative description of what must be done>",
+  "owner": ["Cole", "Tim", "Declan"],
+  "acceptance_criteria": [
+    "<Testable, outcome-focused criterion — e.g. POST /api/endpoint returns 200 with correct payload>"
+  ],
+  "status": "pending",
+  "created_at": "YYYY-MM-DDTHH:MM:SS",
+  "updated_at": "YYYY-MM-DDTHH:MM:SS",
+  "depends_on": [],
+  "instructions": "<Specific notes for the assigned agent — e.g. rounding rules, naming conventions, constraints>",
+  "architectural_refs": "<File path or section in architecture.md that applies — leave empty string if none>"
+}

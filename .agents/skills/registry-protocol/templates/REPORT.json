@@ -1,0 +1,10 @@
+{
+  "report_id": "REPORT-###",
+  "task_id": "TASK-###",
+  "status": "completed",
+  "created_at": "YYYY-MM-DDTHH:MM:SS",
+  "updated_at": "YYYY-MM-DDTHH:MM:SS",
+  "notices": "",
+  "requests": "",
+  "summary": "<Concise description of what was implemented and where — e.g. Added M-value calculation logic at /backend/apis/m_values.py>"
+}

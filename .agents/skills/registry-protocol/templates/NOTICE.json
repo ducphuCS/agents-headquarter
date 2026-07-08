@@ -1,0 +1,10 @@
+{
+  "notice_id": "NOTICE-###",
+  "task_id": "TASK-###",
+  "status": "pending",
+  "raised_by": "Cole",
+  "description": "<What conflict or deviation was discovered — e.g. The task requires Streamlit, but the architecture mandates FastAPI>",
+  "response": "",
+  "created_at": "YYYY-MM-DDTHH:MM:SS",
+  "updated_at": "YYYY-MM-DDTHH:MM:SS"
+}
